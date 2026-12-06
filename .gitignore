@@ -1,0 +1,38 @@
+# Build & Cargo
+target/
+**/*.rs.bk
+*.pdb
+*.ilk
+
+# Release archives
+*.zip
+*.7z
+
+# Logs, caches, and runtime data
+*.log
+*.log.err
+logs/
+cache/
+data/
+captures/
+
+# Local config & paths
+options.ini
+settings.ini
+game-dir.txt
+
+# Game dumps & copyrighted assets
+*.rpf
+*.xvd
+*.xvc
+game_scarlett_master.exe
+xboxbvhbuilder.dll
+amd_fidelityfx_loader_xbox.dll
+libhttpclient.gdk.dll
+bink2scarlett.dll
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
